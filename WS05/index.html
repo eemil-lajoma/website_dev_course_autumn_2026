@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Eemilin eka HTML-sivu</title>
+    <link rel="stylesheet" href="main.css" />
+    <link rel="icon" type="image/png" href="./images/favicon-new-white.png" />
+  </head>
+
+  <body class="light-theme">
+    <header class="site-header">
+      <div class="site-header__content">
+        <span class="site-header__logo"
+          >Web-sivuston kehittäminen NDV226SN</span
+        >
+        <h1 class="site-title">Eemilin eka HTML-sivu</h1>
+        <div class="site-header__subtitle">
+          Tää on mun eka HTML-sivu ja tää on siistii
+        </div>
+      </div>
+    </header>
+
+    <nav class="responsive-nav">
+      <button
+        class="menu-toggle"
+        type="button"
+        aria-expanded="false"
+        aria-controls="primary-navigation"
+      >
+        ☰ Menu
+      </button>
+      <ul class="nav-list" id="primary-navigation">
+        <li><a href="./index.html" aria-current="page">Home</a></li>
+        <li><a href="./gallery.html">Galleria</a></li>
+        <li><a href="./contact.html">Contact</a></li>
+      </ul>
+    </nav>
+
+
+    <div class="layout-grid">
+      <main>
+        <div class="content-box">
+          <h1 style="color: #000000">Mun eka nettisivu yeah!</h1>
+
+          <style>
+            h1 {
+              color: rgb(0, 0, 0);
+            }
+          </style>
+
+          <div class="intro-layout">
+            <div class="intro-copy">
+              <h2>Vähän tietoa meikästä</h2>
+              <p>
+                Moro! Olen Eemil Lajoma, 23-vuotias nuori mies Vantaalta ja
+                opiskelen tietojenkäsittelyä Laurea-ammattikorkeakoulussa. Oon
+                tykännyt tähän mennessä eniten just tästä web-ohjelmointi
+                kurssista!!
+              </p>
+              <p>
+                Koulun ulkopuolella mun intohimo on musiikki. Oon soittanut ihan
+                lapsesta asti monia soittimia, sähkökitara on kuitenkin mun
+                pääinstrumentti. Tykkään myös seurata jalkapalloa, mun lempi
+                seurajoukkue on Manchester United ja maajoukkueista kannatan
+                Englantia.
+              </p>
+              <p>
+                Soitan kitaraa bändissä nimeltä "Cryptic Hatred", perustettiin
+                se ylä-asteella parhaitten kaverien kanssa. Ollaan julkaistu
+                kaksi levyä, kolmas tulossa ens keväänä ja ollaan päästy soittaa
+                tosi siisteis paikois matkan varrella, suomessa ja ulkomailla.
+                Pistän tähän alle kuvan meijän keikalt!!
+              </p>
+            </div>
+
+            <figure class="intro-photo">
+              <img
+                src="./images/eemilselfie.jpg"
+                alt="Kuva minusta"
+                class="filter-image"
+              />
+            </figure>
+          </div>
+          <h2 class="keikkakuva">Cryptic Hatred - Tiivistämö, Helsinki 2024</h2>
+          <figure class="gig-photo">
+            <img
+              src="./images/keikkakuva.jpg"
+              alt="Kuva Cryptic Hatredin keikalta"
+            />
+          </figure>
+          <div class="responsive-container">
+            <div class="column">
+              <h3>Turnstile - GLOW ON</h3>
+              <img
+                src="./images/glowon.png"
+                alt="Turnstile - GLOW ON album cover"
+                class="responsive-image"
+              />
+            </div>
+            <div class="column">
+              <h3>Turnstile - NEVER ENOUGH</h3>
+              <img
+                src="./images/neverenough.png"
+                alt="Turnstile - NEVER ENOUGH album cover"
+                class="responsive-image"
+              />
+            </div>
+          </div>
+
+          <div class="media-query-box">Resize the window to see the effect</div>
+        </div>
+      </main>
+    </div>
+
+    <footer>
+      <p>&copy; 2026 Eemil Lajoma. All rights reserved.</p>
+    </footer>
+    <script>
+      const menuToggle = document.querySelector(".menu-toggle");
+      const navigation = document.querySelector(".responsive-nav");
+
+      menuToggle.addEventListener("click", () => {
+        const isExpanded = menuToggle.getAttribute("aria-expanded") === "true";
+        menuToggle.setAttribute("aria-expanded", String(!isExpanded));
+        navigation.classList.toggle("is-open", !isExpanded);
+      });
+    </script>
+  </body>
+</html>
