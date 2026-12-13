@@ -1,0 +1,7 @@
+/* Compatibility entry point; new pages load base.css and one page stylesheet. */
+@import url("base.css");
+@import url("contact.css");
+@import url("about.css");
+@import url("home.css");
+@import url("live.css");
+@import url("merch.css");
