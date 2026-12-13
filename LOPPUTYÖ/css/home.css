@@ -124,3 +124,51 @@
   border: 0;
 }
 
+@media (max-width: 767.98px) {
+  .album-hero {
+    grid-template-columns: 1fr;
+    gap: 24px;
+    padding: clamp(20px, 6vw, 32px);
+  }
+
+  .album-hero h1 {
+    font-size: clamp(2.25rem, 11vw, 3.5rem);
+  }
+
+  .album-hero-art {
+    max-width: 420px;
+    margin: 0 auto;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .album-hero {
+    gap: 18px;
+    margin: 24px auto;
+  }
+
+  .album-hero-kicker {
+    margin-bottom: 8px;
+  }
+
+  .album-hero h1 {
+    margin-bottom: 14px;
+  }
+
+  .album-hero-release {
+    font-size: 1.15rem;
+  }
+
+  .album-hero-description {
+    line-height: 1.55;
+  }
+
+  .album-hero-preorder {
+    margin-top: 14px;
+  }
+
+  .spotify-albums {
+    grid-template-columns: 1fr;
+  }
+}
+
